@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv\\scripts\\activate)",
+      "Bash(pip install *)",
+      "Bash(venv\\scripts\\python.exe *)",
+      "Bash(taskkill *)"
+    ]
+  },
+  "$version": 3
+}
